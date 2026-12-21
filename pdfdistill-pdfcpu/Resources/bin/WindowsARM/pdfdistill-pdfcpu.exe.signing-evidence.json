@@ -1,0 +1,37 @@
+{
+  "schema_version": 1,
+  "source": {
+    "repository": "miyako/pdfdistill-pdfcpu",
+    "repository_id": "1438644637",
+    "owner_id": "1725068",
+    "workflow_ref": "miyako/pdfdistill-pdfcpu/.github/workflows/windows-signing.yml@refs/heads/main",
+    "service_workflow_ref": "miyako/4d-windows-signing/.github/workflows/sign-windows.yml@64b109de5473650452815bffe045dc2006abfaf4",
+    "ref": "refs/heads/main",
+    "event": "workflow_dispatch",
+    "commit": "201bc811c4bf65b8d53d96045da584343a149771",
+    "run_id": "50797297118",
+    "run_attempt": "1",
+    "artifact_id": "17436771471",
+    "artifact_sha256": "0d226a7980fcc7fce8bee885c5430f56852a912e98c07963e1acd878304df4f9",
+    "policy_ref": "miyako/4d-windows-signing@refs/heads/main",
+    "policy_sha": "41132f589e51616b4af1364d51e6e44654432d99"
+  },
+  "files": [
+    {
+      "path": "pdfdistill-pdfcpu-arm64.exe",
+      "original_sha256": "dadfa1fbcde494bc06ae96e195e2a021d4a18c4982fbdf35f79c2b75549e2036",
+      "signed_sha256": "16ed49c41e0f4537a137ab9fb9cc86073caa860f60f7c6778d4c1c2bdb58733a",
+      "signature": {
+        "path": "pdfdistill-pdfcpu-arm64.exe",
+        "valid": true,
+        "subject": "CN=\u682a\u5f0f\u4f1a\u793e\u30d5\u30a9\u30fc\u30c7\u30a3\u30fc\u30fb\u30b8\u30e3\u30d1\u30f3, O=\u682a\u5f0f\u4f1a\u793e\u30d5\u30a9\u30fc\u30c7\u30a3\u30fc\u30fb\u30b8\u30e3\u30d1\u30f3, L=\u6e0b\u8c37\u533a, S=Tokyo-to, C=JP",
+        "profile_eku": "1.3.6.1.4.1.311.97.463203905.194164305.189419576.777365369",
+        "signer_thumbprint": "C87CB94F2547B2118B3CE034B23F8AB542A0E001",
+        "signer_root_sha256": "5367f20c7ade0e2bca790915056d086b720c33c1fa2a2661acf787e3292e1270",
+        "timestamped": true,
+        "timestamp_subject": "CN=Microsoft Public RSA Time Stamping Authority, OU=nShield TSS ESN:7D00-05E0-D947, OU=Microsoft America Operations, O=Microsoft Corporation, L=Redmond, S=Washington, C=US",
+        "timestamp_root_sha256": "5367f20c7ade0e2bca790915056d086b720c33c1fa2a2661acf787e3292e1270"
+      }
+    }
+  ]
+}
